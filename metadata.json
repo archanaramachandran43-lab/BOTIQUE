@@ -1,0 +1,6 @@
+{
+  "name": "Google AI Studio Playground",
+  "description": "An interactive full-stack sandbox for prototyping prompts, testing system instructions, adjusting temperature config, and generating production-ready code with Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
